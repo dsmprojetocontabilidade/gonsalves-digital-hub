@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <main>
-      <div>Hello world!</div>
+      <div>Criando a página da gonsalves hub</div>
     </main>
   );
 }
